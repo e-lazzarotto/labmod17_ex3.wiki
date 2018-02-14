@@ -1,4 +1,4 @@
-# Modellazione di una vasca
+# Modellazione di una vasca: DuraSquare (Cod. Art. 700426)
 ### Partire da un cubo (_box_) e applicare il modificatore _Edit poly_.
 ### ![](https://github.com/e-lazzarotto/labmod17_ex3/blob/master/img/tutorial/vasca_1.png)
 ### Selezionando _Edge_ inserire _loop_ verticali e orizzontali utilizzando il comando _Swift loop_.
