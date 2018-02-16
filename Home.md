@@ -11,7 +11,7 @@
 ### Selezionare l'oggetto modellato e applicare il modificatore _Symmetry_. 
 ### ![](https://github.com/e-lazzarotto/labmod17_ex3/blob/master/img/tutorial/vasca_6.png)
 ### Posizionare l'asse di simmetria sul limite destro dell'oggetto.
-### https://github.com/e-lazzarotto/labmod17_ex3/blob/master/img/tutorial/vasca_7.png
+### ![](https://github.com/e-lazzarotto/labmod17_ex3/blob/master/img/tutorial/vasca_7.png)
 ### Creare due buchi utilizzando i _Loop_ precedentemente creati.
 ### Uno al centro della figura (vista TOP) e l'altro su uno dei due lati interni della vasca.
 ### Creare le diagonali del quadrato di partenza, selezionare il vertice centrale selezioanre il comando _Chamfer_. 
